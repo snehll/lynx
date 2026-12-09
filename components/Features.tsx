@@ -5,13 +5,13 @@ import { Truck, Wrench, Globe, ShieldCheck } from "lucide-react";
 const features = [
   {
     icon: Globe,
-    title: "Worldwide Delivery",
-    desc: "Fast shipping to any country",
+    title: "International Delivery",
+    desc: "International delivery subject to applicable trade, sanctions and export control requirements.",
   },
   {
     icon: Truck,
-    title: "Turnkey Procurement",
-    desc: "We source, deliver, and install",
+    title: "Procurement Coordination",
+    desc: "Procurement and delivery coordination within our licensed scope.",
   },
   {
     icon: Wrench,
@@ -20,8 +20,8 @@ const features = [
   },
   {
     icon: ShieldCheck,
-    title: "Quality Guaranteed",
-    desc: "All parts tested and certified",
+    title: "Documentation & Quality",
+    desc: "Product documentation and quality requirements are confirmed for each order.",
   },
 ];
 

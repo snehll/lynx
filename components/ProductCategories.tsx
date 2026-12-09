@@ -13,12 +13,14 @@ export default function ProductCategories() {
             Spare Parts for All Major Equipment
           </h2>
           <p className="text-xl text-gray-300">
-            OEM & high-quality aftermarket — always available
+            Availability and lead times are confirmed individually.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {categories.map((cat, i) => (
+          {categories
+            .filter((cat) => cat.group === "parts")
+            .map((cat, i) => (
             <AnimatedSection key={i}>
               <Card className="group relative overflow-hidden rounded-2xl h-96 cursor-pointer border-0 shadow-lg hover:shadow-2xl hover:shadow-violet-600/40 transition-all duration-500">
                 {/* Background Image or STRONG VIOLET GRADIENT */}

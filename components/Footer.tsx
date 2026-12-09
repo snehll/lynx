@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CompanyDetails from "./CompanyDetails";
 
 export default function Footer() {
   return (
@@ -7,15 +8,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
           <div>
             <h3 className="text-2xl font-bold text-violet-400 mb-4">LYNX</h3>
-            <p className="text-gray-400 text-sm leading-relaxed">
-              LYNX GLOBAL FZ-LLC
-              <br />
-              FDBC1866 Compass Building, Al Shohada Road
-              <br />
-              AL Hamra Industrial Zone-FZ
-              <br />
-              Ras Al Khaimah, United Arab Emirates
-            </p>
+            <CompanyDetails className="text-gray-400 text-sm leading-relaxed" />
           </div>
           <div>
             <h4 className="font-semibold text-violet-400 mb-4">Company</h4>
@@ -65,6 +58,13 @@ export default function Footer() {
                   href="/terms-of-use"
                   className="text-gray-400 hover:text-violet-400">
                   Terms of Use
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/trade-compliance"
+                  className="text-gray-400 hover:text-violet-400">
+                  Trade Compliance &amp; Export Controls
                 </Link>
               </li>
             </ul>

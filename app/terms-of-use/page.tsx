@@ -1,5 +1,10 @@
 // src/app/terms-of-use/page.tsx
-export const metadata = { title: "Terms of Use" };
+import CompanyDetails from "@/components/CompanyDetails";
+
+export const metadata = {
+  title: { absolute: "Terms of Use | Lynx Global" },
+  description: "Website terms, licensed activities and commercial roles.",
+};
 
 export default function TermsOfUse() {
   return (
@@ -7,7 +12,7 @@ export default function TermsOfUse() {
       <div className="container mx-auto px-6 max-w-4xl">
         <h1 className="text-3xl font-bold mb-8 text-black">Terms of Use</h1>
         <p className="text-muted-foreground mb-8">
-          Last Updated: 23.03.2026
+          Last Updated: 09.12.2026
         </p>
 
         <div className="prose prose-lg dark:prose-invert space-y-8 text-muted-foreground">
@@ -17,8 +22,8 @@ export default function TermsOfUse() {
 
           <h2>1. Introduction</h2>
           <p>
-            These Terms of Use (“Terms”) govern your access to and use of the website located at{" "}
-            <a href="https://lynxglobal.ae/" className="text-violet-600 hover:underline">https://lynxglobal.ae/</a> (“Website”), operated by Aegis Overseas FZ-LLC, a company incorporated in the Ras Al Khaimah Free Zone, United Arab Emirates (“Company”, “we”, “us”, or “our”).
+            These Terms govern access to and use of{" "}
+            <a href="https://lynxglobal.ae/" className="text-violet-600 hover:underline">https://lynxglobal.ae/</a>, operated by Lynx Global FZ-LLC, a company incorporated in Ras Al Khaimah, United Arab Emirates, under Commercial Licence No. 5030471 issued by RAKEZ.
           </p>
           <p>
             By accessing or using this Website, you agree to be bound by these Terms. If you do not agree, you must not use the Website.
@@ -39,19 +44,8 @@ export default function TermsOfUse() {
           </p>
 
           <h2>3. Scope of Services</h2>
-          <p>The Company operates as:</p>
-          <ul>
-            <li>Supplier (under direct contracts); and/or</li>
-            <li>Broker/intermediary, facilitating transactions between third-party buyers and sellers</li>
-          </ul>
-          <p>When acting as a broker:</p>
-          <ul>
-            <li>The Company does not take ownership of goods</li>
-            <li>The Company does not act as manufacturer or end supplier</li>
-            <li>The Company earns commission-based compensation</li>
-          </ul>
           <p>
-            All specific rights and obligations are governed exclusively by separate written agreements.
+            The Company is licensed for Commercial Brokers and Heavy Equipment &amp; Machinery Spare Parts Trading. It may act as a direct supplier of eligible spare parts or as a commercial intermediary within the scope of its licence. The Company’s role, remuneration and responsibilities are defined in each written agreement. When acting solely as a broker, it does not take title to the goods and receives the agreed brokerage fee or commission.
           </p>
 
           <h2>4. No Reliance on Website Content</h2>
@@ -111,7 +105,7 @@ export default function TermsOfUse() {
           <ul>
             <li>Is not responsible for third-party performance</li>
             <li>Does not guarantee third-party products or services</li>
-            <li>Acts only within the role defined in the конкрет transaction (supplier or broker)</li>
+            <li>Acts within the role defined in each specific transaction, whether as a supplier or a commercial intermediary</li>
           </ul>
           <p>
             All third-party engagements are subject to separate contractual terms.
@@ -130,6 +124,9 @@ export default function TermsOfUse() {
           </ul>
           <p>
             Binding obligations arise only under specific agreements.
+          </p>
+          <p>
+            Logistics and technical services requiring separate authorizations are performed by appropriately licensed third-party providers. The Company’s coordination role and any delivery obligations are specified in the relevant written agreement. All transactions are subject to applicable licensing, trade and export control requirements. Any cargo insurance, where applicable, is arranged with authorized insurance providers under the relevant contractual terms.
           </p>
 
           <h2>10. Limitation of Liability</h2>
@@ -183,15 +180,7 @@ export default function TermsOfUse() {
           </p>
 
           <h2>15. Contact Information</h2>
-          <p>
-            <strong>Lynx Global FZ-LLC</strong>
-            <br />
-            Ras Al Khaimah Free Zone, United Arab Emirates
-            <br />
-            Email: <a href="mailto:hello@lynxglobal.ae" className="text-violet-600 hover:underline">hello@lynxglobal.ae</a>
-            <br />
-            Website: <a href="https://lynxglobal.ae/" className="text-violet-600 hover:underline">https://lynxglobal.ae/</a>
-          </p>
+          <CompanyDetails />
         </div>
       </div>
     </article>

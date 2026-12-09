@@ -10,7 +10,11 @@ import {
 } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
-export const metadata = { title: "About Us" };
+export const metadata = {
+  title: { absolute: "About Lynx Global | RAKEZ Licensed Company" },
+  description:
+    "Learn about our licensed spare parts trading and commercial brokerage activities.",
+};
 
 export default function AboutPage() {
   return (
@@ -26,10 +30,12 @@ export default function AboutPage() {
             About Us
           </h1>
           <p className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto font-light leading-relaxed drop-shadow-lg">
-            Operating from United Arab Emirates, we manage procurement and
-            export of industrial products, spare parts, and raw materials. Our
-            company bridges suppliers and buyers through efficient, transparent,
-            and secure trade operations.
+            Lynx Global FZ-LLC operates under Commercial Licence No. 5030471
+            issued by Ras Al Khaimah Economic Zone Authority (RAKEZ). Our
+            licensed activities are Commercial Brokers and Heavy Equipment &amp;
+            Machinery Spare Parts Trading. We facilitate commercial transactions
+            between buyers and suppliers and supply eligible spare parts under
+            direct contracts.
           </p>
         </div>
       </section>
@@ -48,26 +54,13 @@ export default function AboutPage() {
                   We speak the language of both technology and logistics —
                   ensuring precision and predictability for every client.
                 </p>
-                <p className="text-white font-medium text-lg">
-                  From single spare part orders to complete turbine overhauls —
-                  we handle complexity so you don’t have to.
-                </p>
               </div>
 
               {/* Stats — Electric purple */}
-              <div className="grid grid-cols-3 gap-8 mt-12">
-                {[
-                  { label: "Years Active", value: "15+" },
-                  { label: "Countries Served", value: "40+" },
-                  { label: "Partners", value: "200+" },
-                ].map((stat) => (
-                  <div key={stat.label} className="text-center">
-                    <div className="text-5xl font-bold text-violet-400">
-                      {stat.value}
-                    </div>
-                    <div className="text-gray-400 mt-2">{stat.label}</div>
-                  </div>
-                ))}
+              <div className="mt-12">
+                <div className="text-3xl font-bold text-violet-400">
+                  Over 15 years of combined industry experience
+                </div>
               </div>
             </AnimatedSection>
 
@@ -77,7 +70,7 @@ export default function AboutPage() {
                 { icon: Globe, title: "Europe & Asia Focus" },
                 { icon: Truck, title: "Full Logistics Chain" },
                 { icon: Users, title: "Personal Project Manager" },
-                { icon: ShieldCheck, title: "100% Compliance" },
+                { icon: ShieldCheck, title: "Commitment to Trade Compliance" },
               ].map((item, i) => (
                 <AnimatedSection key={i}>
                   <Card className="p-8 text-center hover:scale-105 transition-transform duration-300 bg-zinc-900 border border-violet-900/50 hover:border-violet-500 hover:shadow-2xl hover:shadow-violet-600/30">

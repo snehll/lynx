@@ -1,6 +1,11 @@
+import CompanyDetails from "@/components/CompanyDetails";
 import ContactForm from "@/components/ContactForm";
 
-export const metadata = { title: "Contact Us" };
+export const metadata = {
+  title: { absolute: "Contact Lynx Global FZ-LLC" },
+  description:
+    "Contact our UAE team for spare parts and commercial brokerage inquiries.",
+};
 
 export default function ContactPage() {
   return (
@@ -13,10 +18,8 @@ export default function ContactPage() {
             Let’s Work Together
           </h1>
           <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto drop-shadow">
-            Tell us what you need — spare part, full project, or logistics
-            support.
-            <br />
-            We reply within 4 hours.
+            Tell us about your spare parts or commercial brokerage inquiry. We
+            aim to respond during business hours.
           </p>
         </div>
       </section>
@@ -32,25 +35,14 @@ export default function ContactPage() {
             </div>
             <div className="space-y-8">
               <div>
-                <h3 className="text-2xl font-semibold text-violet-400 mb-4">
-                  LYNX GLOBAL FZ-LLC
-                </h3>
-                <p className="text-gray-300 leading-relaxed">
-                  FDBC1866 Compass Building, Al Shohada Road
-                  <br />
-                  AL Hamra Industrial Zone-FZ
-                  <br />
-                  Ras Al Khaimah, United Arab Emirates
-                  <br />
-                  Email: hello@lynxglobal.ae
-                </p>
+                <CompanyDetails className="text-gray-300 leading-relaxed" />
               </div>
               <div>
                 <h3 className="text-2xl font-semibold text-violet-400 mb-4">
                   Response Time
                 </h3>
                 <p className="text-xl text-gray-300">
-                  Usually within 4 hours (Mon–Fri)
+                  We aim to respond during business hours.
                 </p>
               </div>
             </div>

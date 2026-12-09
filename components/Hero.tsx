@@ -24,23 +24,20 @@ export default function Hero() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight drop-shadow-2xl">
-            From United Arab Emirates we support
+            Heavy Equipment Spare Parts Trading
             <br />
             <span className="text-transparent bg-clip-text bg-linear-to-r from-violet-400 to-purple-400">
-              international trade
+              &amp; Commercial Brokerage
             </span>
-            <br />
-            with technological efficiency
-            <br />
-            and reliable coordination.
           </h1>
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
             className="text-xl md:text-2xl text-gray-300 mb-12 max-w-5xl mx-auto font-light">
-            Our location in the Middle East allows us to connect suppliers and
-            buyers quickly and confidently.
+            Lynx Global FZ-LLC is a UAE-based company specializing in spare
+            parts trading for heavy equipment and industrial machinery and
+            commercial brokerage within the scope of its commercial licence.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}

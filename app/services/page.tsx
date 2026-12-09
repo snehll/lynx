@@ -1,5 +1,6 @@
 import {
-  Truck,
+  Wrench,
+  Handshake,
   Plane,
   Ship,
   PackageSearch,
@@ -8,35 +9,44 @@ import {
 } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
-export const metadata = { title: "Services" };
+export const metadata = {
+  title: { absolute: "Commercial Brokerage & Spare Parts Services | Lynx" },
+  description:
+    "Supplier sourcing, eligible spare parts supply and permitted third-party coordination.",
+};
 
 const services = [
   {
+    icon: Wrench,
+    title: "Heavy Equipment & Machinery Spare Parts Trading",
+    desc: "Supply of eligible spare parts and components within the scope of our commercial licence.",
+  },
+  {
+    icon: Handshake,
+    title: "Commercial Brokerage",
+    desc: "Facilitation of commercial transactions between buyers and suppliers of industrial equipment and related products.",
+  },
+  {
     icon: Plane,
-    title: "Air Transportation",
+    title: "Third-Party Transportation Coordination",
     desc: "Fast delivery for urgent needs",
   },
   {
-    icon: Truck,
-    title: "Heavy Transportation",
-    desc: "Specialised industrial cargo",
-  },
-  {
     icon: Ship,
-    title: "Sea & Intermodal Freight",
+    title: "Freight Coordination through Licensed Providers",
     desc: "Cost-effective long-distance solutions",
   },
   {
     icon: PackageSearch,
-    title: "Turnkey Procurement",
+    title: "Supplier Sourcing & Procurement Coordination",
     desc: "We source, verify, and deliver",
   },
   {
     icon: FileCheck,
-    title: "Customs & Documentation",
+    title: "Trade Documentation Coordination",
     desc: "Full compliance support",
   },
-  { icon: Globe, title: "Project Logistics", desc: "End-to-end coordination" },
+  { icon: Globe, title: "Delivery and Project Coordination", desc: "End-to-end coordination" },
 ];
 
 export default function ServicesPage() {
@@ -50,8 +60,11 @@ export default function ServicesPage() {
             Our Services
           </h1>
           <p className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto drop-shadow">
-            Full selection of transport and trade-related logistics tailored to
-            international operations
+            Where required and permitted, we coordinate with independent,
+            appropriately licensed service providers for transportation,
+            storage, customs clearance, installation and maintenance. Such
+            regulated services are performed by the respective authorized
+            providers.
           </p>
         </div>
       </section>

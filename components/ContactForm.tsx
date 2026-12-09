@@ -23,6 +23,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { toast } from "sonner";
+import Link from "next/link";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -67,7 +68,7 @@ export default function ContactForm({ companyName }: ContactFormProps) {
 
       if (data.success) {
         toast.success(
-          "Message sent successfully! We'll reply within 24 hours.",
+          "Message sent successfully! We aim to respond during business hours.",
         );
         form.reset();
       } else {
@@ -139,25 +140,13 @@ export default function ContactForm({ companyName }: ContactFormProps) {
                   </SelectTrigger>
                 </FormControl>
                 <SelectContent>
-                  <SelectItem value="Air Transportation">
-                    Air Transportation
+                  <SelectItem value="Spare Parts Trading">
+                    Spare Parts Trading
                   </SelectItem>
-                  <SelectItem value="Heavy Transportation">
-                    Heavy Transportation
+                  <SelectItem value="Commercial Brokerage">
+                    Commercial Brokerage
                   </SelectItem>
-                  <SelectItem value="Sea & Intermodal Freight">
-                    Sea & Intermodal Freight
-                  </SelectItem>
-                  <SelectItem value="Turnkey Procurement">
-                    Turnkey Procurement
-                  </SelectItem>
-                  <SelectItem value="Customs & Documentation">
-                    Customs & Documentation
-                  </SelectItem>
-                  <SelectItem value="Project Logistics">
-                    Project Logistics
-                  </SelectItem>
-                  <SelectItem value="Other">Other</SelectItem>
+                  <SelectItem value="General Inquiry">General Inquiry</SelectItem>
                 </SelectContent>
               </Select>
               <FormMessage />
@@ -182,6 +171,18 @@ export default function ContactForm({ companyName }: ContactFormProps) {
             </FormItem>
           )}
         />
+
+        <p className="text-sm text-gray-400">
+          Please review our{" "}
+          <Link
+            href="/privacy-policy"
+            className="text-violet-400 underline hover:text-violet-300">
+            Privacy Policy
+          </Link>{" "}
+          for details on how we process your personal information. Do not
+          submit sensitive or confidential information through this form unless
+          appropriate safeguards have been agreed.
+        </p>
 
         <Button
           type="submit"

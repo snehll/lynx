@@ -1,5 +1,8 @@
 // src/app/privacy-policy/page.tsx
-export const metadata = { title: "Privacy Policy" };
+export const metadata = {
+  title: { absolute: "Privacy Policy | Lynx Global" },
+  description: "Learn how Lynx Global processes website inquiry data.",
+};
 
 export default function PrivacyPolicy() {
   return (
@@ -7,7 +10,7 @@ export default function PrivacyPolicy() {
       <div className="container mx-auto px-6 max-w-4xl">
         <h1 className="text-3xl font-bold mb-8 text-black">Privacy Policy</h1>
         <p className="text-muted-foreground mb-8">
-          Last Updated: November 25, 2025
+          Last Updated: December 9, 2026
         </p>
 
         <div className="prose prose-lg dark:prose-invert space-y-8 text-muted-foreground">
@@ -29,9 +32,11 @@ export default function PrivacyPolicy() {
           <p>We may collect and process the following information:</p>
           <ul>
             <li>
-              <strong>Personal information you provide directly:</strong> when
-              you fill out a contact or callback form, including your name and
-              phone number.
+              When you submit an inquiry, we collect your name, email address,
+              message and any optional details you provide, including your
+              telephone number and selected service. We use this information to
+              respond to your inquiry and manage related business
+              communications, subject to applicable data protection laws.
             </li>
             <li>
               <strong>Automatically collected information:</strong> such as your

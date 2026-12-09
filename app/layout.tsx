@@ -8,9 +8,13 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "LYNX | UAE Industrial Trade", template: "%s | LYNX" },
+  metadataBase: new URL("https://lynxglobal.ae"),
+  title: {
+    default: "Lynx Global | Spare Parts & Commercial Brokerage",
+    template: "%s | LYNX",
+  },
   description:
-    "From UAE we support international trade with a balance of technological efficiency and reliable coordination.",
+    "UAE-based heavy equipment spare parts trading and commercial brokerage.",
   openGraph: {
     title: "LYNX GLOBAL FZ-LLC",
     description:
